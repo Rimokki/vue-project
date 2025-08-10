@@ -1,0 +1,10 @@
+{
+  "compilerOptions": {
+    "paths": {
+      "@/*": ["./src/*"]
+    },
+    "lib": ["es2015", "dom"],
+    "types": ["element-plus"]
+  },
+  "exclude": ["node_modules", "dist"]
+}
